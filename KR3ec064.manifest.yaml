@@ -1,0 +1,95 @@
+canonical_identifier: bkk:krp/KR3ec064/v1
+canonical_location: https://kanripo.org/bkk/KR3ec064/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 長沙藥解
+  identifiers:
+    krp: KR3ec064
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec064.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ec064_000.yaml, hash: 'sha256:b4cd50866ed24a995c023de6cb95a88d36263157c2d48410ad1dd9abede90531'}
+  - {seq: 1, filename: KR3ec064_001.yaml, hash: 'sha256:3b530cb9654ac35b8df01eac8a3e76d8f0f11bb5fcea364532f2d1167b3e5a92'}
+  - {seq: 2, filename: KR3ec064_002.yaml, hash: 'sha256:b7a564ad2c6a1a66f16f4d77fd62e5f3c86beb99ac29e5e2a2a1533ec8f75a3c'}
+  - {seq: 3, filename: KR3ec064_003.yaml, hash: 'sha256:5c09a1c85cb5edaf8a17bdc0e5757a19310cb2d677d8951cfdcf1ede00ce9112'}
+  - {seq: 4, filename: KR3ec064_004.yaml, hash: 'sha256:7a0e686a0579e513008c8d3d438d3a3c57ee1526c3cfe8f04747d5df13ac30da'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ec064_000.markers.yaml, hash: 'sha256:90b2b7dbc918ac0aa0c6f6e10d310231ecf6904369b327f214163dcf8a50c6c8'}
+  - {seq: 1, role: markers, filename: assets/KR3ec064_001.markers.yaml, hash: 'sha256:8f3a502b1ef1657d37b09ca44be75045b711576b591b0cacb55ac768d1cdeb55'}
+  - {seq: 2, role: markers, filename: assets/KR3ec064_002.markers.yaml, hash: 'sha256:2923504d82893fa027bd28ed312c026e67e4e3f27b1f7ef63c5d44ccebbf6a11'}
+  - {seq: 3, role: markers, filename: assets/KR3ec064_003.markers.yaml, hash: 'sha256:71fc781fe15146acd1fafb6935da975f3f96bd88ad002acbffc3261e51972225'}
+  - {seq: 4, role: markers, filename: assets/KR3ec064_004.markers.yaml, hash: 'sha256:196964c787323b48cd794d7d6fb620473ef79ee8b03bb4072bd8d02e9a845ff3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ec064_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 957
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec064_jc_000-d3.h1s1
+    span:
+    - front
+    - 957
+    - 1460
+  label: 後序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ec064_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 21889
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ec064_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 16328
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ec064_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 13305
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ec064_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 13461
+  label: 卷四
+  type: section
+  level: 1
+hash: sha256:84d70d4da31f6e6b4cff31eb65dc0cfab19e161631c2f75e28652d6479dad9e6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
